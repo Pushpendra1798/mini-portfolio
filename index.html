@@ -1,11 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Pushpendra Kumar Shah — software developer portfolio. Explore projects, skills and achievements.">
+  <title>Pushpendra Kumar Shah — Player One</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-    
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="Go to top">[ PKS ]</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#levels">LEVELS</a><a href="#powerups">POWER-UPS</a><a href="#about">PLAYER BIO</a><a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="eyebrow"><span class="status-dot"></span> INSERT COIN <span class="blink">_</span> PLAYER 001</div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Aspiring SOFTWARE DEVELOPER · PLAYER ONE</p>
+          <h1 class="display">HELLO,<br>I'M <span class="stroke">PUSH</span>PENDRA<span class="period">.</span></h1>
+          <p class="hero-description" id="heroIntro"></p>
+          <div class="button-row">
+            <a class="button button-light" href="#levels">▶ START GAME</a>
+            <a class="button button-dark" id="resumeLink" href="#" target="_blank" rel="noreferrer">VIEW RESUME ↗</a>
+          </div>
+        </div>
+        <aside class="player-card" aria-label="Player profile">
+          <div class="card-top"><span>PLAYER PROFILE</span><span>LVL. 04</span></div>
+          <div class="avatar" id="avatarInitials">PK</div>
+          <h2 id="playerName">PUSHPENDRA SHAH</h2>
+          <p class="role-label" id="playerRole">SOFTWARE DEVELOPER</p>
+          <div class="stat-row"><span>HP</span><span>100%</span></div><div class="meter"><span style="width:100%"></span></div>
+          <div class="stat-row"><span>XP</span><span>LEARNING EVERY DAY</span></div><div class="meter"><span style="width:78%"></span></div>
+          <div class="player-location" id="playerLocation">BHOPAL, INDIA</div>
+        </aside>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>EST. 2026</span></div>
+    </section>
+
+    <section class="section wrap" id="levels">
+      <div class="section-heading reveal"><div><p class="section-index">01 / SELECT YOUR MISSION</p><h2 class="section-title">GAME LEVELS<span class="period">.</span></h2></div><span class="section-count" id="projectCount">04 MISSIONS</span></div>
+      <div class="levels-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="section wrap" id="powerups">
+      <div class="section-heading reveal"><div><p class="section-index">02 / INVENTORY</p><h2 class="section-title">POWER-UPS<span class="period">.</span></h2></div><span class="section-count">SKILL INVENTORY</span></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-heading reveal"><div><p class="section-index">03 / CHARACTER STORY</p><h2 class="section-title">PLAYER BIO<span class="period">.</span></h2></div></div>
+      <div class="bio-panel reveal">
+        <div class="panel-meta"><span>PLAYER BIO</span><span id="bioLocation">INDIA / BHOPAL</span></div>
+        <h3>CODE. LEARN. REPEAT.</h3>
+        <p id="aboutText"></p>
+        <div class="bio-facts" id="bioFacts"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="achievements">
+      <div class="section-heading reveal"><div><p class="section-index">04 / PLAYER JOURNEY</p><h2 class="section-title">ACHIEVEMENTS<span class="period">.</span></h2></div></div>
+      <div class="timeline reveal" id="timeline"></div>
+    </section>
+
+    <section class="section wrap" id="contact">
+      <div class="contact-panel reveal">
+        <p class="section-index">FINAL LEVEL / YOUR TURN</p>
+        <h2 class="display">LET'S BUILD<br>SOMETHING<br><span class="stroke">COOL.</span></h2>
+        <p id="contactText">Have an idea, an opportunity, or just want to talk tech? My inbox is open.</p>
+        <div class="button-row centered" id="socialLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><span id="copyright"></span><span>BUILT WITH ♥ AND A LOT OF CODE.</span><a href="#top">BACK TO TOP ↑</a></footer>
 </body>
 </html>
