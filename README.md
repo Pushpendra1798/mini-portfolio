@@ -1,43 +1,51 @@
-# Retro Arcade Developer Portfolio
+# 🎮 Mini Portfolio
 
-A static, responsive portfolio built with HTML, CSS and vanilla JavaScript. No build command or framework is required.
+A modern, responsive developer portfolio inspired by classic retro video games and 8-bit arcade aesthetics. It transforms a traditional portfolio into a gaming experience where projects become levels, skills become power-ups, and achievements represent the developer's journey.
 
-## Files
+Built with **HTML, CSS, and Vanilla JavaScript**, featuring a bold black-and-white theme, smooth scroll animations, interactive hover effects, and a mobile-friendly layout.
 
-- `index.html` — page structure
-- `styles.css` — black-and-white arcade styling and responsive layout
-- `content.js` — **edit this file to change your name, intro, projects, skills, achievements and links**
-- `script.js` — renders content, mobile navigation and scroll reveal animations
+## ✨ Features
 
-## Before publishing
+- Retro arcade-inspired black-and-white design.
+- Fully responsive layout for mobile, tablet, and desktop.
+- Interactive hero section and player profile.
+- Project showcase presented as game levels.
+- Technical skills displayed as power-ups.
+- About section and achievements timeline.
+- Smooth scroll reveal animations.
+- Interactive hover effects and navigation.
+- Contact section with social media links.
+- Centralized and easy-to-edit portfolio content.
 
-Open `content.js` and replace:
-- `your.email@example.com`
-- `YOUR-LINKEDIN-USERNAME`
-- `YOUR-GITHUB-USERNAME` and project repository URLs
+## 🛠️ Technologies Used
 
-Add a public resume PDF URL to `resumeUrl` if you want the Resume button to appear. If you do not have a resume link yet, leave it as an empty string.
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Google Fonts
+- Vercel (Deployment)
 
-Check every project description, skill and achievement for accuracy.
+## 📁 Project Structure
 
-## Preview locally
+```text
+retro-arcade-portfolio/
+├── index.html
+├── styles.css
+├── content.js
+├── script.js
+└── README.md
+```
 
-You can open `index.html` directly in a browser. For a local development server, use VS Code's Live Server extension.
+## 🎯 Project Goal
 
-## Deploy to Vercel
+To create a unique and engaging developer portfolio that combines creativity, modern web design, and retro gaming aesthetics while showcasing technical skills, projects, and professional achievements.
 
-1. Create a GitHub repository, for example `retro-arcade-portfolio`.
-2. Upload all five files in this folder to the repository root.
-3. Visit https://vercel.com and sign in with GitHub.
-4. Click **Add New → Project** and import your repository.
-5. Framework Preset: **Other**.
-6. Build Command: leave blank.
-7. Output Directory: leave blank (or `.` if Vercel requires a value).
-8. Click **Deploy**.
-9. Vercel will provide a public `*.vercel.app` URL.
+## 👨‍💻 Author
 
-Whenever you push changes to the connected GitHub repository, Vercel will redeploy automatically.
+**Pushpendra Kumar Shah**
 
-## Notes
+---
 
-This is a frontend-only static portfolio. It does not require environment variables, a database, or a backend.
+⭐ If you like this project, consider giving it a star!
+
+**Code. Play. Learn. Repeat.** 🎮
